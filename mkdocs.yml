@@ -61,3 +61,9 @@ nav:
   - Home: index.md
   - Process: process.md
   - Theory selection: theory_selection.md
+
+# Google Analytics (GA4). mkdocs-material injects the gtag snippet itself.
+extra:
+  analytics:
+    provider: google
+    property: G-48RJDXZTPJ
